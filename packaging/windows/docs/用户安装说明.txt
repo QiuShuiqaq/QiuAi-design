@@ -1,0 +1,32 @@
+QiuAi-design Windows 离线安装说明
+
+一、推荐安装方式
+请直接使用离线完整安装包：
+QiuAi-design-Offline-Full
+
+二、安装步骤
+1. 打开目录中的 `QiuAi-design-Offline-Setup.exe`
+2. 选择安装位置后完成安装
+3. 安装完成后，双击桌面快捷方式 `QiuAi-design`
+
+三、首次启动
+1. 首次启动会自动初始化数据目录
+2. 默认访问地址：
+   http://127.0.0.1:9090
+3. 如果浏览器没有自动打开，可以手动访问上面的地址
+
+四、数据目录
+默认数据目录：
+%LOCALAPPDATA%\QiuAi-design\data
+
+五、日志目录
+默认日志目录：
+%LOCALAPPDATA%\QiuAi-design\data\logs
+
+六、卸载说明
+卸载程序只会删除软件安装目录。
+如果你希望彻底删除本地数据，请手动删除：
+%LOCALAPPDATA%\QiuAi-design
+
+七、说明
+这个离线安装包体积较大，但安装更快，且安装完成后可以直接使用。
